@@ -1,0 +1,33 @@
+{
+  "name": "tension-mining",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Minera tensões humanas de pesquisa bruta e devolve um inventário ranqueado, com evidência, peso e eixo. Também desenha a pesquisa quando só há o problema.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "tension-mining",
+      "source": "./",
+      "description": "Minera tensões humanas de pesquisa bruta e devolve um inventário ranqueado, com evidência, peso e eixo. Também desenha a pesquisa quando só há o problema.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "estrategia",
+        "planejamento",
+        "pesquisa",
+        "tensao",
+        "insight",
+        "strategy",
+        "research"
+      ]
+    }
+  ]
+}
