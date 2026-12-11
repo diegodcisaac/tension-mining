@@ -4,23 +4,25 @@
 
 Uma skill para agentes de IA (Claude Code, Claude e outros compatíveis com o formato [Agent Skills](https://agentskills.io)), feita para quem trabalha com estratégia e planejamento de comunicação. Em português.
 
+Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
+
 [English version](README.en.md)
 
 ## O que esta skill faz
 
-Pesquisa costuma terminar em lista de achados. Esta skill lê o material atrás de atrito: duas forças verdadeiras puxando a mesma pessoa em direções opostas. Ela faz três coisas:
+Pesquisa costuma terminar em lista de achados. Esta skill lê o material à procura de tensão: duas forças verdadeiras puxando a mesma pessoa em direções opostas. Os modos de uso:
 
-- **Mineração:** você entrega transcrições, avaliações, dados de comportamento ou relatórios, e recebe um inventário de tensões ranqueado. Cada tensão sai com dono, evidência, peso e eixo.
-- **Desenho:** você entrega só o problema, e recebe um roteiro de 4 a 7 prompts de pesquisa, organizados por tipo de evidência, com um prompt obrigatório que procura evidência contra a sua hipótese.
-- **Sondagem:** com ferramenta de busca, uma varredura curta que calibra o roteiro e colhe falas literais.
+- **Mineração:** você entrega transcrições, avaliações, dados de comportamento ou relatórios, e recebe um inventário de tensões em ordem de peso. Cada tensão sai com quem a sente, a evidência, o peso e o eixo, que é a palavra central da tensão.
+- **Desenho:** você entrega só o problema, e recebe um roteiro de quatro a sete prompts de pesquisa, organizados por tipo de evidência, com um prompt obrigatório que procura evidência contra a sua hipótese.
+- **Sondagem:** quando o agente tem ferramenta de busca, ele faz uma varredura curta, que ajusta o roteiro e recolhe falas literais.
 
-O peso de cada tensão é o peso da melhor evidência anexada. Tensão sem dado de decisão não passa de qualificadora, por mais bonita que soe. A skill para na tensão: ela não escreve o insight.
+O peso de cada tensão é o peso da melhor evidência anexada. A tensão decisiva tem um dado que mostra a pessoa escolhendo. A que não tem esse dado fica como qualificadora, o nível abaixo, por mais bonita que soe. A skill para na tensão: ela não escreve o insight.
 
 Leia a skill inteira em [`skills/tension-mining/SKILL.md`](skills/tension-mining/SKILL.md).
 
 ## Veja funcionando
 
-O inventário de tensões da **Quintal**, uma assinatura fictícia de refeições congeladas: uma tensão decisiva, duas qualificadoras, quatro descartes com motivo e a pauta de pesquisa que destrava o resto.
+O inventário de tensões da **Quintal**, uma assinatura fictícia de refeições congeladas: uma tensão decisiva, duas qualificadoras, quatro descartes com motivo e a pauta de pesquisa que falta para dar peso às outras.
 
 [Abrir o exemplo](skills/tension-mining/exemplos/quintal-03-tensoes.md)
 
@@ -61,7 +63,7 @@ Fale normalmente. A skill entra quando o assunto pede:
 ## O que esta skill não faz
 
 - **Não inventa evidência.** Sem matéria-prima, não minera. Lacuna fica escrita como lacuna.
-- **Não escreve insight.** O inventário aponta o eixo e para. A virada é trabalho da etapa seguinte.
+- **Não escreve insight.** O inventário aponta o eixo e para. Escrever o insight é trabalho da etapa seguinte.
 - **Não enche a lista.** Uma tensão decisiva bem ancorada vale mais que oito frágeis.
 
 ## Faz parte de um pacote
