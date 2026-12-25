@@ -1,7 +1,7 @@
 {
   "name": "tension-mining",
-  "description": "Minera tensões humanas de pesquisa bruta e devolve um inventário ranqueado, com evidência, peso e eixo. Também desenha a pesquisa quando só há o problema.",
-  "version": "0.2.0",
+  "description": "Leia avaliações, entrevistas e dados com a IA e encontre o que o seu cliente quer e o que o segura, com a prova ao lado.",
+  "version": "0.3.0",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"
