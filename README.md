@@ -1,3 +1,5 @@
+![tension-mining](assets/banner.png)
+
 # Tension Mining
 
 **Da pilha de pesquisa às tensões que decidem escolha, cada uma com a evidência e o peso à vista.**
