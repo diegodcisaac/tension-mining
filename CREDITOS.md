@@ -2,17 +2,17 @@
 
 Esta skill aplica métodos e conceitos de outras pessoas. Esta página diz o que é de quem. Os métodos estão descritos com palavras próprias, e a recomendação é sempre ler a fonte.
 
-## Mineração de tensões
+## Leitura de tensões
 
 **De quem é:** formulação desta skill.
-**O que é formulação desta skill:** os três modos (desenho, sondagem e mineração), a regra da aterrissagem, os dez movimentos, a hierarquia de evidência, a regra de segunda mão, a prontidão de flip e a bateria de seis testes.
+**O que é formulação desta skill:** os dois caminhos (ler o material e planejar a pesquisa), as dez perguntas para procurar tensões e a tabela que liga o tipo de prova ao peso.
 
 ## Four Points
 
 **De quem é:** Mark Pollard.
-**O que é dele:** o framework de quatro campos (Problem, Insight, Advantage, Strategy), que dá o vocabulário de chegada desta skill.
+**O que é dele:** o framework de quatro campos (Problem, Insight, Advantage, Strategy), para o qual esta skill prepara o material.
 **Onde ler:** *Strategy Is Your Words* (2020), [markpollard.net](https://www.markpollard.net) e a comunidade [Sweathead](https://www.sweathead.com).
-**O que não é dele:** os pesos (decisiva, qualificadora, ornamental), a regra do teto e os três mecanismos de flip. São formulação do pacote [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), de onde esta skill vem.
+**O que não é dele:** os pesos das tensões. São formulação do pacote [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), de onde esta skill vem.
 
 ## Formato
 

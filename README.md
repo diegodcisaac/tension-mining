@@ -2,88 +2,88 @@
 
 # Tension Mining
 
-**Da pilha de pesquisa às tensões que decidem escolha, cada uma com a evidência e o peso à vista.**
-
-Uma skill para agentes de IA (Claude Code, Claude e outros compatíveis com o formato [Agent Skills](https://agentskills.io)), feita para quem trabalha com estratégia e planejamento de comunicação. Em português.
-
-Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
+**Tem avaliações, entrevistas ou comentários de clientes? Leia tudo com a IA e descubra o que eles querem e o que os segura.**
 
 [English version](README.en.md)
 
-## O que esta skill faz
-
-Pesquisa costuma terminar em lista de achados. Esta skill lê o material à procura de tensão: duas forças verdadeiras puxando a mesma pessoa em direções opostas. Os modos de uso:
-
-- **Mineração:** você entrega transcrições, avaliações, dados de comportamento ou relatórios, e recebe um inventário de tensões em ordem de peso. Cada tensão sai com quem a sente, a evidência, o peso e o eixo, que é a palavra central da tensão.
-- **Desenho:** você entrega só o problema, e recebe um roteiro de quatro a sete prompts de pesquisa, organizados por tipo de evidência, com um prompt obrigatório que procura evidência contra a sua hipótese.
-- **Sondagem:** quando o agente tem ferramenta de busca, ele faz uma varredura curta, que ajusta o roteiro e recolhe falas literais.
-
-O peso de cada tensão é o peso da melhor evidência anexada. A tensão decisiva tem um dado que mostra a pessoa escolhendo. A que não tem esse dado fica como qualificadora, o nível abaixo, por mais bonita que soe. A skill para na tensão: ela não escreve o insight.
-
-Leia a skill inteira em [`skills/tension-mining/SKILL.md`](skills/tension-mining/SKILL.md).
+Cliente raramente diz direto o que sente. Fica num "mas", num pedido de desculpa, num jeitinho que ele deu sozinho. Com esta skill, a IA lê o material inteiro à procura disso, mostra a prova e conta o que poderia desmentir. Você decide o que faz sentido.
 
 ## Veja funcionando
 
-O inventário de tensões da **Quintal**, uma assinatura fictícia de refeições congeladas: uma tensão decisiva, duas qualificadoras, quatro descartes com motivo e a pauta de pesquisa que falta para dar peso às outras.
+A dona de um café juntou 42 avaliações para entender quem passa a tarde com um café só. O caso é inventado.
 
-[Abrir o exemplo](skills/tension-mining/exemplos/quintal-03-tensoes.md)
+> "Melhor lugar para trabalhar, mas fico sem graça de ocupar mesa só com um café."
+>
+> "Pedi um segundo que nem queria, para poder ficar."
 
-A Quintal não existe. Todos os números, falas e concorrentes do caso foram inventados.
+Ela achava que era folga. As avaliações falavam de vergonha. [Leia a resposta inteira](skills/tension-mining/exemplos/cafe-avaliacoes.md).
+
+## Experimente
+
+Junte o material, copie um destes e complete com o seu caso:
+
+- "Tenho estas avaliações de clientes. O que elas dizem?"
+- "Fiz estas entrevistas e não sei o que tirar delas. Me ajuda?"
+- "Ainda não tenho pesquisa nenhuma. O que eu preciso perguntar, e para quem?"
+
+Antes de enviar, tire nomes, telefones e o que possa identificar alguém.
+
+## O que você recebe
+
+1. O que mais aparece, em uma frase, e quem vive isso.
+2. A prova, com a fala ou o número.
+3. O que pode desmentir.
+4. O que o material não mostra.
+5. Um próximo passo.
+
+Se o trabalho for para um cliente ou uma equipe, peça o documento completo. Veja o [exemplo da Quintal](skills/tension-mining/exemplos/quintal-03-tensoes.md), uma marca inventada.
+
+## O que ela não faz
+
+- **Não inventa fala nem número.** O que falta fica escrito como falta.
+- **Não trata uma frase como prova.** Uma pessoa mostra que algo existe. Para saber se pesa na escolha, é preciso ver o que as pessoas fazem.
+- **Não escreve a campanha.** Ela para no que o cliente vive.
 
 ## Instalação
 
-### Claude Code
+### No aplicativo Claude, sem terminal
+
+1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
+2. Abra a pasta `skills` e compacte a pasta `tension-mining` que está dentro dela.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Abra uma conversa, envie o material e faça a sua pergunta.
+
+A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### No Claude Code
 
 ```
 /plugin marketplace add diegodcisaac/tension-mining
 /plugin install tension-mining@tension-mining
 ```
 
-### Qualquer agente compatível, com `npx skills`
+### Em outros agentes, com terminal
 
 ```bash
-npx skills add diegodcisaac/tension-mining
+npx skills add diegodcisaac/tension-mining -g
 ```
 
-### Manual
-
-```bash
-git clone https://github.com/diegodcisaac/tension-mining.git
-cp -R tension-mining/skills/tension-mining ~/.claude/skills/
-```
-
-No aplicativo Claude, compacte a pasta `skills/tension-mining` em um arquivo `.zip` (a pasta inteira, e não só os arquivos de dentro) e envie como skill personalizada. O caminho do menu muda conforme a versão: veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
-
-## Como usar
-
-Fale normalmente. A skill entra quando o assunto pede:
-
-- "Minere as tensões destas entrevistas e destes dados."
-- "Só tenho o problema. Que pesquisa eu preciso pedir?"
-- "Este relatório de pesquisa sustenta alguma tensão decisiva?"
-
-## O que esta skill não faz
-
-- **Não inventa evidência.** Sem matéria-prima, não minera. Lacuna fica escrita como lacuna.
-- **Não escreve insight.** O inventário aponta o eixo e para. Escrever o insight é trabalho da etapa seguinte.
-- **Não enche a lista.** Uma tensão decisiva bem ancorada vale mais que oito frágeis.
+Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para todos os seus projetos.
 
 ## Faz parte de um pacote
 
-Esta skill é uma das quatro do pacote [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), que vai do briefing ao insight: `problem-framing`, `trend-spotting`, `tension-mining` e `four-points`. Ela funciona sozinha. Com o pacote, cada skill lê o documento da anterior.
+Esta skill também vem no [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), com outras três que ajudam a ir do problema à estratégia. Se você instalar o pacote, não precisa deste repositório.
 
-Se você instalar o pacote, não precisa deste repositório: a skill já vem nele, igual.
-
-Este repositório é uma cópia gerada a partir do pacote. Correções e sugestões entram por lá: [abra uma issue no pacote](https://github.com/diegodcisaac/estrategia-skills/issues).
+Correções e sugestões entram [pelo pacote](https://github.com/diegodcisaac/estrategia-skills/issues), porque esta é uma cópia.
 
 ## Créditos
 
-A lista do que é de cada autor e do que é formulação própria está em [CREDITOS.md](CREDITOS.md).
+O método é próprio e prepara material para o Four Points, de Mark Pollard. Os detalhes estão em [CREDITOS.md](CREDITOS.md).
 
 ## Autor
 
-Feito por [Diego Isaac](https://github.com/diegodcisaac), estrategista de comunicação.
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
 
 ## Licença
 
-[MIT](LICENSE). Use, adapte e distribua, mantendo o aviso de autoria.
+[MIT](LICENSE).
