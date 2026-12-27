@@ -1,4 +1,7 @@
-![tension-mining](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Tension Mining e a frase: A IA lê a pesquisa inteira e mostra o que as pessoas querem e o que as segura. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Tension Mining
 
@@ -29,6 +32,8 @@ Junte o material, copie um destes e complete com o seu caso:
 Antes de enviar, tire nomes, telefones e o que possa identificar alguém.
 
 ## O que você recebe
+
+![Chocolat encontra um cartão vermelho no meio de muitos cartões brancos](assets/chocolat-cena.jpg)
 
 1. O que mais aparece, em uma frase, e quem vive isso.
 2. A prova, com a fala ou o número.
@@ -82,7 +87,9 @@ O método é próprio e prepara material para o Four Points, de Mark Pollard. Os
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
