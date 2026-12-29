@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Tension Mining e a frase: A IA lê a pesquisa inteira e mostra o que as pessoas querem e o que as segura. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Tension Mining e a frase: A IA analisa a pesquisa e identifica as tensões do público, com a evidência de cada uma. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Tension Mining
