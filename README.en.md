@@ -57,7 +57,7 @@ Before you send the material, remove names, phone numbers and any data that iden
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/tension-mining), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder and compress the `tension-mining` folder inside it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Start a conversation, send the material and ask your question.
