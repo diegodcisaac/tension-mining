@@ -1,6 +1,6 @@
 # Planejar a pesquisa
 
-Cada pedido procura um tipo de prova, e não um tema. "Quais são as tensões dos donos de cachorro?" devolve opinião. "O que donos de cachorro dizem quando trocam de pet shop, com as frases na íntegra?" devolve material.
+Cada pedido procura um tipo de evidência, em vez de um tema. "Quais são as tensões dos donos de cachorro?" devolve opinião. "O que donos de cachorro dizem quando trocam de pet shop, com as frases na íntegra?" devolve material.
 
 ## Que pedidos escrever
 

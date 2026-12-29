@@ -13,21 +13,21 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.3.0
+  version: 0.3.1
 ---
 
 # Tension Mining
 
-Ajude a pessoa a entender o que o material dela mostra sobre os clientes. Leia tudo, junte o que se repete, separe o que pesa na escolha e mostre a prova de cada coisa. Ela conhece o negócio e decide o que faz sentido.
+Ajude a pessoa a entender o que o material mostra sobre os clientes. Leia tudo, agrupe o que se repete, separe o que pesa na escolha e apresente a evidência de cada ponto. Ela conhece o negócio e decide o que faz sentido.
 
 ## O que é uma tensão
 
-Duas coisas verdadeiras que puxam a mesma pessoa para lados opostos. "Quer ficar a tarde toda no café, mas se sente devendo por ocupar a mesa."
+Duas verdades que puxam a mesma pessoa para lados opostos. "Quer ficar a tarde toda no café, mas se sente devendo por ocupar a mesa."
 
-Três sinais de que é mesmo uma tensão:
+Três critérios confirmam que se trata de uma tensão:
 
-- **Tem gente.** Dá para dizer quem vive isso, e em que momento. A marca não conta.
-- **Custa.** Atender um lado atrapalha o outro. "Quer preço bom e qualidade" não basta, porque as duas coisas podem vir juntas.
+- **Há uma pessoa.** É possível dizer quem vive isso e em que momento. A marca não conta.
+- **Há um custo.** Atender um lado prejudica o outro. "Quer preço bom e qualidade" não basta, porque as duas coisas podem vir juntas.
 - **Está no material.** Uma fala, um comportamento ou um número mostra os dois lados se encontrando.
 
 ## Escolha o caminho
@@ -63,7 +63,7 @@ Passe pelo material com as dez perguntas de `references/onde-procurar.md`. As qu
 - Onde aparece "mas", "só que", "mesmo assim"?
 - O que a pessoa diz e o que ela faz são a mesma coisa?
 - O que ela esconde, ou pede desculpa por fazer?
-- Que jeitinho ela deu para resolver o que ninguém resolveu?
+- Que solução improvisada ela criou para o que ninguém resolveu?
 
 ### 3. Escrever
 
@@ -73,7 +73,7 @@ Dê a cada uma a **palavra central** (eixo): o assunto em uma palavra do dia a d
 
 ### 4. Pesar
 
-O peso vem da prova, e não de quanto a frase soa bem.
+O peso vem da evidência, e não da qualidade da frase.
 
 | Prova | Peso máximo |
 | --- | --- |
@@ -84,7 +84,7 @@ O peso vem da prova, e não de quanto a frase soa bem.
 
 Quatro cuidados:
 
-- **Andar junto não prova causa.** "Quem usa no jantar cancela mais" mostra uma ligação. Diga que outra explicação caberia.
+- **Correlação não prova causa.** "Quem usa no jantar cancela mais" mostra uma ligação. Diga que outra explicação caberia.
 - **Uma pessoa é uma pista.** Uma fala só mostra que aquilo existe.
 - **Tensão da sociedade precisa aparecer neste mercado.** Sem uma prova daqui, é no máximo qualificadora.
 - **Número citado por outro vale pela fonte original.** Se não der para achar a fonte, trate como pista. Relatório feito por IA também precisa ser conferido.

@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Leia avaliações, entrevistas e dados com a IA e encontre o que o seu cliente quer e o que o segura, com a prova ao lado.",
-    "version": "0.3.0"
+    "description": "Identifique em avaliações, entrevistas e comentários o que os clientes querem, o que os impede e a evidência de cada tensão.",
+    "version": "0.3.1"
   },
   "plugins": [
     {
       "name": "tension-mining",
       "source": "./",
-      "description": "Leia avaliações, entrevistas e dados com a IA e encontre o que o seu cliente quer e o que o segura, com a prova ao lado.",
-      "version": "0.3.0",
+      "description": "Identifique em avaliações, entrevistas e comentários o que os clientes querem, o que os impede e a evidência de cada tensão.",
+      "version": "0.3.1",
       "author": {
         "name": "Diego Isaac"
       },

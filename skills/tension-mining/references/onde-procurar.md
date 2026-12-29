@@ -7,7 +7,7 @@ Dez perguntas para passar pelo material. Nem todas rendem em todo material. Anot
 | 1 | **Onde há um "mas"?** Também "só que", "apesar de", "mesmo assim". | "Adoro o lugar, mas nunca sei se posso ficar." |
 | 2 | **O que se diz e o que se faz combinam?** Compare a fala com a compra ou o uso. | Diz que o preço decide e compra o mais caro. |
 | 3 | **O que entra na lista e o que decide?** Um atributo pode ser exigido por todos e não escolher ninguém. | Todos pedem segurança. Escolhem pelo atendimento. |
-| 4 | **Que jeitinho a pessoa deu?** Um uso fora do previsto mostra uma falta. | Usa o grupo da família como lista de compras. |
+| 4 | **Que solução a pessoa improvisou?** Um uso fora do previsto mostra uma falta. | Usa o grupo da família como lista de compras. |
 | 5 | **O que pesa, mesmo aparecendo pouco?** O assunto mais citado pode ser só o mais fácil de citar. | Muitos falam do estacionamento. Poucos contam, em detalhe, o dia em que foram mal atendidos. |
 | 6 | **O que ela esconde ou pede desculpa por fazer?** | "Sei que é bobagem, mas..." |
 | 7 | **O que nenhum concorrente diz?** O silêncio pode cobrir um incômodo de todos. | Ninguém fala do que fazer com a embalagem. |

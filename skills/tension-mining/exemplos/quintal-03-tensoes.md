@@ -10,7 +10,7 @@ Data: 2026-01-22
 
 - **O que mais aparece:** a comida que salva a noite de terça é a mesma que se esconde antes de a visita chegar.
 - **A prova:** quem usa a Quintal no jantar de família cancela duas vezes mais do que quem usa no almoço do trabalho, e há falas que explicam o motivo.
-- **O que pode desmentir:** "quero voltar a cozinhar" pode ser um jeito educado de falar de preço.
+- **O que pode desmentir:** "quero voltar a cozinhar" pode ser uma forma educada de falar de preço.
 - **Próximo passo:** `four-points`, com as conferências do fim correndo junto.
 
 ## O que foi lido
@@ -58,7 +58,7 @@ Esta tensão junta duas: a que veio das entrevistas (esconder a embalagem) e a T
 ## O que pode desmentir
 
 - A pesquisa de cancelamento só deixa marcar um motivo. "Quero voltar a cozinhar" pode esconder preço em parte dos casos.
-- A ocasião de uso vem do cadastro, e não do uso real.
+- A ocasião de uso vem do cadastro, sem observação do uso real.
 - Não se sabe se quem fica também esconde a embalagem. Se esconder, isso não explica a saída.
 
 ## Fatos que só a Quintal tem

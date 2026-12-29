@@ -5,60 +5,62 @@
 
 # Tension Mining
 
-**Tem avaliações, entrevistas ou comentários de clientes? Leia tudo com a IA e descubra o que eles querem e o que os segura.**
+**Identifique em avaliações, entrevistas e comentários o que os clientes querem, o que os impede e a evidência de cada tensão.**
 
 [English version](README.en.md)
 
-Cliente raramente diz direto o que sente. Fica num "mas", num pedido de desculpa, num jeitinho que ele deu sozinho. Com esta skill, a IA lê o material inteiro à procura disso, mostra a prova e conta o que poderia desmentir. Você decide o que faz sentido.
+**Tensão** é a presença de duas verdades que puxam a mesma pessoa para lados opostos. Um cliente quer passar a tarde no café e se sente em dívida por ocupar a mesa.
 
-## Veja funcionando
+Os clientes raramente declaram a tensão de forma direta. Ela aparece em um "mas", em um pedido de desculpas ou em uma solução improvisada. Esta skill, um pacote de instruções para agentes de IA, lê o material completo em busca desses sinais, apresenta a evidência e indica o que poderia contestá-la. A interpretação final é sua.
 
-A dona de um café juntou 42 avaliações para entender quem passa a tarde com um café só. O caso é inventado.
+## Exemplo
+
+A dona de um café reuniu 42 avaliações para entender quem passa a tarde com um único café. O caso é fictício.
 
 > "Melhor lugar para trabalhar, mas fico sem graça de ocupar mesa só com um café."
 >
 > "Pedi um segundo que nem queria, para poder ficar."
 
-Ela achava que era folga. As avaliações falavam de vergonha. [Leia a resposta inteira](skills/tension-mining/exemplos/cafe-avaliacoes.md).
+Ela supunha que fosse folga. As avaliações revelaram vergonha. Leia a [análise completa](skills/tension-mining/exemplos/cafe-avaliacoes.md).
 
-## Experimente
+## Entregas
 
-Junte o material, copie um destes e complete com o seu caso:
+![Chocolat encontra um cartão vermelho no meio de muitos cartões brancos](assets/chocolat-cena.jpg)
+
+1. A tensão mais recorrente, em uma frase, e quem a vive.
+2. A evidência: a fala ou o número.
+3. O que pode contestar a leitura.
+4. O que o material não mostra.
+5. Um próximo passo.
+
+Em trabalhos para clientes ou equipes, peça o documento completo. O [exemplo da Quintal](skills/tension-mining/exemplos/quintal-03-tensoes.md), uma marca fictícia, mostra o formato.
+
+## Como usar
+
+Reúna o material e adapte um destes pedidos:
 
 - "Tenho estas avaliações de clientes. O que elas dizem?"
 - "Fiz estas entrevistas e não sei o que tirar delas. Me ajuda?"
 - "Ainda não tenho pesquisa nenhuma. O que eu preciso perguntar, e para quem?"
 
-Antes de enviar, tire nomes, telefones e o que possa identificar alguém.
+Antes de enviar o material, remova nomes, telefones e qualquer dado que identifique alguém.
 
-## O que você recebe
+## Limites
 
-![Chocolat encontra um cartão vermelho no meio de muitos cartões brancos](assets/chocolat-cena.jpg)
-
-1. O que mais aparece, em uma frase, e quem vive isso.
-2. A prova, com a fala ou o número.
-3. O que pode desmentir.
-4. O que o material não mostra.
-5. Um próximo passo.
-
-Se o trabalho for para um cliente ou uma equipe, peça o documento completo. Veja o [exemplo da Quintal](skills/tension-mining/exemplos/quintal-03-tensoes.md), uma marca inventada.
-
-## O que ela não faz
-
-- **Não inventa fala nem número.** O que falta fica escrito como falta.
-- **Não trata uma frase como prova.** Uma pessoa mostra que algo existe. Para saber se pesa na escolha, é preciso ver o que as pessoas fazem.
-- **Não escreve a campanha.** Ela para no que o cliente vive.
+- **Falas e números vêm somente do material.** A skill registra o que falta.
+- **Uma frase isolada comprova que a tensão existe para alguém.** O peso dela na escolha depende do comportamento observado.
+- **A análise termina na experiência do cliente.** A campanha é uma etapa posterior.
 
 ## Instalação
 
 ### No aplicativo Claude, sem terminal
 
-1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
-2. Abra a pasta `skills` e compacte a pasta `tension-mining` que está dentro dela.
-3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
-4. Abra uma conversa, envie o material e faça a sua pergunta.
+1. Nesta página, clique em **Code** e em **Download ZIP**. Descompacte o arquivo.
+2. Abra a pasta `skills` e compacte a pasta `tension-mining`, que está dentro dela.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin** e envie o arquivo compactado. Se o menu exibir **Customize**, acesse Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Inicie uma conversa, envie o material e faça a pergunta.
 
-A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+A execução de código precisa estar ativada nas configurações. Se o menu for diferente, consulte a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### No Claude Code
 
@@ -73,13 +75,13 @@ A execução de código precisa estar ligada nas configurações. Se o menu esti
 npx skills add diegodcisaac/tension-mining -g
 ```
 
-Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para todos os seus projetos.
+Requer [Node.js](https://nodejs.org) 22.20 ou superior. A opção `-g` instala a skill para todos os projetos.
 
-## Faz parte de um pacote
+## Pacote Estratégia Skills
 
-Esta skill também vem no [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), com outras três que ajudam a ir do problema à estratégia. Se você instalar o pacote, não precisa deste repositório.
+Esta skill também integra o [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), com outras três que conduzem do problema à estratégia. Quem instala o pacote não precisa deste repositório.
 
-Correções e sugestões entram [pelo pacote](https://github.com/diegodcisaac/estrategia-skills/issues), porque esta é uma cópia.
+Este repositório é uma cópia. Envie correções e sugestões [pelo pacote](https://github.com/diegodcisaac/estrategia-skills/issues).
 
 ## Créditos
 
@@ -89,7 +91,7 @@ O método é próprio e prepara material para o Four Points, de Mark Pollard. Os
 
 <img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
+[Diego Isaac](https://diegoisaac.com.br) é estrategista de marcas e desenvolve skills de IA para estratégia, marca e comunicação. A Chocolat, sua assistente pessoal de IA, colaborou no projeto e aparece nas imagens desta página.
 
 ## Licença
 
